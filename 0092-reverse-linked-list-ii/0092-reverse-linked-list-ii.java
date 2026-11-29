@@ -9,26 +9,32 @@
  * }
  */
 class Solution {
+
     public ListNode reverseBetween(ListNode head, int left, int right) {
         ListNode head1=new ListNode(10);
-        ListNode temp1=head1;
         head1.next=head;
+        ListNode prev=head1;
+        if(head==null || head.next==null){
+            return head;
+        }
         for(int i=1;i<left;i++){
-            temp1=temp1.next;
+            prev=prev.next;
+            
         }
-        ListNode curr=temp1.next;
-        ListNode prev=null;
-        ListNode agla=null;
-        for(int i=left;i<=right;i++){
-                agla=curr.next;
-                curr.next=prev;
-                prev=curr;
-                curr=agla;
+        ListNode curr=prev.next;
+        ListNode pre=null;
+        ListNode ag=null;
+        ListNode tem=prev.next;
+        for(int i=0;i<=right-left;i++){
+            ag=curr.next;
+            curr.next=pre;
+            pre=curr;
+            curr=ag;
         }
-        ListNode start=temp1.next;
-        temp1.next=prev;
-        start.next=curr;
+        prev.next=pre;
+        tem.next=curr;
         return head1.next;
-        
+
+
     }
 }
