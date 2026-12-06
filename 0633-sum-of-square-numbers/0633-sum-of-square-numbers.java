@@ -1,20 +1,22 @@
 class Solution {
     public boolean judgeSquareSum(int c) {
+        
 
+        long right=(long)(Math.sqrt(c));
         long left=0;
-        long right=(long)Math.sqrt(c);
         while(left<=right){
-            long sum=left*left+right*right;
-            if(sum==c){
+             long total=left*left+right*right;
+             if(total==c){
                 return true;
-            }
-            if(sum<c){
+             }
+            if(total<c){
                 left++;
             }
             else{
                 right--;
             }
         }
+
         return false;
     }
 }
