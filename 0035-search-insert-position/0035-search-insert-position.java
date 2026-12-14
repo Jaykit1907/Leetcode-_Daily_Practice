@@ -5,7 +5,7 @@ class Solution {
         while(start<=end){
             int mid=(start+end)/2;
             if(nums[mid]==target){
-                end=mid-1;
+                return mid;
             }
             else if(nums[mid]>target){
                 end=mid-1;
@@ -15,5 +15,6 @@ class Solution {
             }
         }
         return start;
+        
     }
 }
