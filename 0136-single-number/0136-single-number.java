@@ -1,10 +1,9 @@
 class Solution {
     public int singleNumber(int[] nums) {
-        int val=0;
+        int total=0;
         for(int i=0;i<nums.length;i++){
-            val=val^nums[i];
+            total=total^nums[i];
         }
-
-        return val;
+        return total;
     }
 }
