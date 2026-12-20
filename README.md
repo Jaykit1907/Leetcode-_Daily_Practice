@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0075-sort-colors) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0136-single-number) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0075-sort-colors) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0141-linked-list-cycle](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/0151-reverse-words-in-a-string) |
