@@ -9,22 +9,20 @@
  * }
  */
 class Solution {
-    public ListNode reverseList(ListNode head) {
-        ListNode prev=null;
+    static ListNode reverse(ListNode head){
         ListNode curr=head;
+        ListNode prev=null;
         ListNode agla=null;
-        if(head==null || head.next==null){
-            return head;
-        }
-
         while(curr!=null){
             agla=curr.next;
             curr.next=prev;
             prev=curr;
             curr=agla;
         }
-        
-
         return prev;
+    }
+    public ListNode reverseList(ListNode head) {
+        ListNode reversed=reverse(head);
+        return reversed;
     }
 }
