@@ -10,15 +10,16 @@ class Solution {
                 if(st.size()==0){
                     return false;
                 }
-                else if((st.peek()=='(' && ch==')')
-                || (st.peek()=='{' && ch=='}') ||
-                (st.peek()=='[' && ch==']')){
-                    st.pop();
-                }
-                else {
-                    return false;
-                }
+                else if(st.peek()=='(' && ch==')' ||
+                        st.peek()=='{' && ch=='}' ||
+                        st.peek()=='[' && ch==']'){
+                            st.pop();
+                        }
+            
+            else{
+                return false;
             }
+        }
         }
         return st.size()==0;
     }
