@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -509,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Jaykit1907/Leetcode-_Daily_Practice/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
