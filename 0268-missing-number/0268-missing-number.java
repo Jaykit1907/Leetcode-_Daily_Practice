@@ -5,6 +5,7 @@ class Solution {
             sum+=nums[i];
         }
         int total=(nums.length*(nums.length+1))/2;
+
         return total-sum;
     }
 }
